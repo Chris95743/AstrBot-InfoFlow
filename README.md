@@ -19,12 +19,14 @@
 > - `astrbot/core/utils/webhook_utils.py`：统一 Webhook 回调地址生成
 > - `dashboard/`：平台图标映射、中英文 i18n、移除调试用 `console.log`
 > - `tests/test_infoflow_adapter.py`、`tests/test_infoflow_webhook_adapter.py`：适配器测试
+> - `install/`：改自官方的一键安装脚本，安装源指向本仓库；`astrbot/dashboard/dist` 已提交预构建 WebUI，装完即可用
 >
 > ### 已排除的内容
 >
 > - 本地运行数据（`data/`、数据库、日志、临时文件）
-> - 虚拟环境与依赖目录（`venv/`、`node_modules/`、构建产物）
+> - 虚拟环境与依赖目录（`venv/`、`node_modules/`）
 > - 个人插件与本地配置，均未上传
+
 >
 > 上游项目的版权与许可证归原作者所有。本仓库同样遵循 **AGPL-3.0-or-later**，详见 [LICENSE](LICENSE)。
 

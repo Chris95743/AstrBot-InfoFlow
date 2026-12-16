@@ -1,0 +1,1 @@
+import{B as i}from"./index-BSrAVD8u.js";import{r}from"./_.contribution-CrX3p-sa.js";import"./editor.api-B1fO8V3D.js";r({id:"ini",extensions:[".ini",".properties",".gitconfig"],filenames:["config",".gitattributes",".gitconfig",".editorconfig"],aliases:["Ini","ini"],loader:()=>i(()=>import("./ini-Drc7WvVn.js"),[])});

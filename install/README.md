@@ -42,4 +42,5 @@ uv tool install --python 3.12 --force "git+https://github.com/Chris95743/AstrBot
 ## 与本仓库代码同步的前提
 
 - 脚本通过 `git` 拉取源码，因此机器上需要先安装 [git](https://git-scm.com/downloads)（脚本会检测并提示）。
-- 仓库中的 `astrbot/dashboard/dist`（WebUI 构建产物）未提交，安装后首次 `astrbot run` 会沿用上游逻辑自动下载与 `v4.29.4` 匹配的 WebUI 资源。
+- 仓库里已提交预构建的 WebUI（`astrbot/dashboard/dist`，含 `infoflow` 图标与平台配置），安装后启动即可直接用，不需要联网下载 WebUI、也不需要 Node.js。
+
