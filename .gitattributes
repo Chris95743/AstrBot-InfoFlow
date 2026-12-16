@@ -1,0 +1,5 @@
+# Prebuilt WebUI assets must stay byte-identical to the build output.
+astrbot/dashboard/dist/** -text
+
+# The shell installer is piped into bash, so it must keep LF endings.
+install/*.sh text eol=lf
